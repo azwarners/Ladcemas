@@ -1,5 +1,16 @@
 # Ladcemas
 
+## Architecture snapshot — 2026-12-06
+
+Lightweight application launcher and optional operator lifecycle controls. Aggregare owns declarative deployment; Ladcemas presents installed applications and may expose explicitly authorized controls.
+
+**Current state:** Ladcemas-Lite read-only Flask launcher is the working first slice; lifecycle controls and cross-host management are future work.
+
+**Direction:** Preserve launcher and consider favicon polish (#7); specify optional runtime controls (#2, #5); defer multi-host administration and shared alarm dispatch (#3, #4) pending demonstrated need. Do not duplicate inference scheduling or Redless execution.
+
+See [ROADMAP.md](ROADMAP.md) and [GitHub Issues](https://github.com/azwarners/Ladcemas/issues). The snapshot distinguishes current capabilities from plans; it is not a release or deployment verification.
+
+
 Ladcemas is a planned installer and orchestration interface for self-hosted applications. **Ladcemas-Lite** is its first working slice: a small, read-only Flask page with links to the installed web applications recorded in Aggregare's deployment report.
 
 ## Run Ladcemas-Lite
